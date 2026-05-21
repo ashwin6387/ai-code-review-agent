@@ -1,0 +1,12 @@
+streamlit
+openai
+gitpython
+PyGithub
+python-dotenv
+pandas
+pydantic
+matplotlib
+plotly
+tree_sitter
+tqdm
+cachetools
